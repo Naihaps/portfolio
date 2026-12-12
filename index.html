@@ -1,53 +1,84 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Naiha PS | Portfolio</title>
+    <meta name="description" content="Naiha PS - B.Tech Information Technology Student Portfolio">
+
+    <title>Naiha PS | Engineering Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <nav>
-            <h2 class="logo">Naiha PS</h2>
+    <div class="background-glow"></div>
 
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <!-- NAVBAR -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">Naiha<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+
             </ul>
+
         </nav>
+
     </header>
 
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
+    <!-- HERO SECTION -->
 
-        <div class="hero-content">
+    <section class="hero" id="home">
 
-            <p class="intro">Hello, I'm</p>
+        <div class="hero-content reveal">
 
-            <h1>Naiha PS</h1>
+            <p class="intro">HELLO, I'M</p>
 
-            <h2>B.Tech Information Technology Student</h2>
+            <h1>Naiha <span>PS</span></h1>
+
+            <h2>
+                B.Tech Information Technology Student
+            </h2>
+
+            <h3 class="typing-line">
+                Interested in <span id="typing-text"></span>
+            </h3>
 
             <p class="hero-text">
-                Learning, building and exploring technology through
-                creative projects and continuous improvement.
+                I am an engineering student passionate about technology,
+                programming and building creative digital solutions.
+                I enjoy learning new skills and turning ideas into projects.
             </p>
 
             <div class="hero-buttons">
 
-                <a href="#projects" class="btn">
-                    View Projects
+                <a href="#projects" class="btn primary-btn">
+                    Explore My Projects
                 </a>
 
                 <a href="#contact" class="btn secondary-btn">
@@ -56,70 +87,197 @@
 
             </div>
 
+            <div class="social-links">
+
+                <a href="https://github.com/Naihaps"
+                    target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a href="https://www.linkedin.com/in/naiha-p-s-941161337/"
+                    target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual reveal">
+
+            <div class="code-card">
+
+                <div class="code-header">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <p>developer.js</p>
+                </div>
+
+                <div class="code-content">
+
+                    <p><span class="code-purple">const</span> developer = {</p>
+
+                    <p class="indent">
+                        name: <span class="code-green">'Naiha PS'</span>,
+                    </p>
+
+                    <p class="indent">
+                        role: <span class="code-green">'IT Student'</span>,
+                    </p>
+
+                    <p class="indent">
+                        skills: [
+                    </p>
+
+                    <p class="indent2">
+                        <span class="code-green">'HTML'</span>,
+                    </p>
+
+                    <p class="indent2">
+                        <span class="code-green">'CSS'</span>,
+                    </p>
+
+                    <p class="indent2">
+                        <span class="code-green">'JavaScript'</span>,
+                    </p>
+
+                    <p class="indent2">
+                        <span class="code-green">'Python'</span>
+                    </p>
+
+                    <p class="indent">],</p>
+
+                    <p class="indent">
+                        learning: <span class="code-green">'Everyday'</span>
+                    </p>
+
+                    <p>};</p>
+
+                </div>
+
+            </div>
+
+            <div class="floating-tag tag-one">💻 Developer</div>
+            <div class="floating-tag tag-two">🚀 Always Learning</div>
+
         </div>
 
     </section>
 
 
-    <!-- About Section -->
-    <section id="about">
+    <!-- ABOUT SECTION -->
 
-        <h2 class="section-title">About Me</h2>
+    <section class="section" id="about">
 
-        <div class="about-content">
+        <div class="section-heading reveal">
 
-            <p>
-                I am a B.Tech Information Technology student with an
-                interest in programming, web development and technology.
-                I enjoy learning new concepts, developing projects and
-                improving my technical skills through practical experience.
-            </p>
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
 
-            <p>
-                I believe in learning continuously, building useful
-                projects and growing step by step as a developer.
-            </p>
+        </div>
+
+        <div class="about-container reveal">
+
+            <div class="about-main">
+
+                <h3>Engineering Student & Technology Enthusiast</h3>
+
+                <p>
+                    I am a third-year B.Tech Information Technology student
+                    at Government Engineering College, Idukki.
+                </p>
+
+                <p>
+                    I am interested in programming, web development and
+                    exploring new technologies. I enjoy working on
+                    practical projects that help me improve my technical
+                    and problem-solving skills.
+                </p>
+
+                <p>
+                    My goal is to continuously learn, build useful
+                    applications and grow as an engineer.
+                </p>
+
+            </div>
+
+            <div class="about-stats">
+
+                <div class="stat-card">
+                    <h3>03+</h3>
+                    <p>Projects</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>06+</h3>
+                    <p>Technical Skills</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>2026</h3>
+                    <p>Learning & Building</p>
+                </div>
+
+            </div>
 
         </div>
 
     </section>
 
 
-    <!-- Skills Section -->
-    <section id="skills">
+    <!-- SKILLS SECTION -->
 
-        <h2 class="section-title">Skills</h2>
+    <section class="section" id="skills">
+
+        <div class="section-heading reveal">
+
+            <p class="section-label">WHAT I WORK WITH</p>
+            <h2>Technical <span>Skills</span></h2>
+
+            <p class="section-description">
+                Technologies and tools I have learned and worked with.
+            </p>
+
+        </div>
 
         <div class="skills-container">
 
-            <div class="skill-card">
+            <div class="skill-card reveal">
+                <div class="skill-icon">🌐</div>
                 <h3>HTML</h3>
-                <p>Web Structure</p>
+                <p>Building structured web pages.</p>
             </div>
 
-            <div class="skill-card">
+            <div class="skill-card reveal">
+                <div class="skill-icon">🎨</div>
                 <h3>CSS</h3>
-                <p>Web Design</p>
+                <p>Designing responsive interfaces.</p>
             </div>
 
-            <div class="skill-card">
+            <div class="skill-card reveal">
+                <div class="skill-icon">⚡</div>
                 <h3>JavaScript</h3>
-                <p>Web Development</p>
+                <p>Adding interactive web features.</p>
             </div>
 
-            <div class="skill-card">
+            <div class="skill-card reveal">
+                <div class="skill-icon">🐍</div>
                 <h3>Python</h3>
-                <p>Programming</p>
+                <p>Programming and academic projects.</p>
             </div>
 
-            <div class="skill-card">
-                <h3>C</h3>
-                <p>Programming</p>
+            <div class="skill-card reveal">
+                <div class="skill-icon">💻</div>
+                <h3>C Programming</h3>
+                <p>Programming fundamentals and algorithms.</p>
             </div>
 
-            <div class="skill-card">
+            <div class="skill-card reveal">
+                <div class="skill-icon">🔧</div>
                 <h3>Git & GitHub</h3>
-                <p>Version Control</p>
+                <p>Version control and project hosting.</p>
             </div>
 
         </div>
@@ -127,30 +285,84 @@
     </section>
 
 
-    <!-- Projects Section -->
-    <section id="projects">
+    <!-- PROJECTS SECTION -->
 
-        <h2 class="section-title">Projects</h2>
+    <section class="section" id="projects">
+
+        <div class="section-heading reveal">
+
+            <p class="section-label">MY RECENT WORK</p>
+            <h2>Featured <span>Projects</span></h2>
+
+            <p class="section-description">
+                Some projects I have developed while learning and exploring technology.
+            </p>
+
+        </div>
 
         <div class="projects-container">
 
-            <div class="project-card">
+            <!-- PROJECT 1 -->
 
-                <div class="project-number">01</div>
+            <div class="project-card reveal">
 
-                <h3>Currency Converter</h3>
+                <div class="project-number">01 / WEB DEVELOPMENT</div>
+
+                <h3>Engineering Calculator</h3>
 
                 <p>
-                    A web-based currency converter developed using
-                    HTML, CSS and JavaScript. It allows users to
-                    convert values between different currencies.
+                    An engineering calculation website with tools for
+                    Ohm's Law, electrical power, resistance, AC power
+                    and three-phase power calculations.
                 </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
 
                 <div class="project-links">
 
-                    <a href="https://naihaps.github.io/currency-converter/"
-                       target="_blank"
-                       class="project-btn">
+                    <a href="https://github.com/Naihaps/Engineering-calculator"
+                        target="_blank" rel="noopener noreferrer">
+                        GitHub Repository ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+
+            <div class="project-card reveal">
+
+                <div class="project-number">02 / WEB APPLICATION</div>
+
+                <h3>PaisaBloom</h3>
+
+                <p>
+                    A student-focused money management application
+                    designed to help students track pocket money,
+                    manage savings and complete saving challenges.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Streamlit</span>
+                    <span>Web App</span>
+                </div>
+
+                <div class="project-links">
+
+                    <a href="https://github.com/Naihaps/PaisaBloom"
+                        target="_blank" rel="noopener noreferrer">
+                        GitHub Repository ↗
+                    </a>
+
+                    <a href="https://paisabloom-ys3epofxamdqwh3xcqocjf.streamlit.app/"
+                        target="_blank" rel="noopener noreferrer">
                         Live Demo ↗
                     </a>
 
@@ -159,16 +371,39 @@
             </div>
 
 
-            <div class="project-card">
+            <!-- PROJECT 3 -->
 
-                <div class="project-number">02</div>
+            <div class="project-card reveal">
 
-                <h3>More Projects Coming Soon</h3>
+                <div class="project-number">03 / WEB DEVELOPMENT</div>
+
+                <h3>Currency Converter</h3>
 
                 <p>
-                    Currently learning and working on new projects
-                    to improve my programming and development skills.
+                    A web-based currency converter that helps users
+                    convert values between different currencies
+                    through a simple interface.
                 </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="project-links">
+
+                    <a href="https://github.com/Naihaps/currency-converter"
+                        target="_blank" rel="noopener noreferrer">
+                        GitHub Repository ↗
+                    </a>
+
+                    <a href="https://naihaps.github.io/currency-converter/"
+                        target="_blank" rel="noopener noreferrer">
+                        Live Demo ↗
+                    </a>
+
+                </div>
 
             </div>
 
@@ -177,26 +412,33 @@
     </section>
 
 
-    <!-- Education Section -->
-    <section id="education">
+    <!-- EDUCATION SECTION -->
 
-        <h2 class="section-title">Education</h2>
+    <section class="section" id="education">
 
-        <div class="education-card">
+        <div class="section-heading reveal">
 
-            <span class="education-year">
-                B.Tech
-            </span>
+            <p class="section-label">MY ACADEMIC JOURNEY</p>
+            <h2>My <span>Education</span></h2>
+
+        </div>
+
+        <div class="education-card reveal">
+
+            <div class="education-year">2024 – Present</div>
 
             <h3>Bachelor of Technology</h3>
 
-            <p>
-                Information Technology
-            </p>
+            <h4>Information Technology</h4>
 
             <p>
-                Currently pursuing my B.Tech degree and developing
-                my technical and programming skills.
+                Government Engineering College, Idukki
+            </p>
+
+            <p class="education-description">
+                Currently pursuing B.Tech in Information Technology
+                and developing technical knowledge through coursework,
+                programming and practical projects.
             </p>
 
         </div>
@@ -204,46 +446,70 @@
     </section>
 
 
-    <!-- Contact Section -->
-    <section id="contact">
+    <!-- CONTACT SECTION -->
 
-        <h2 class="section-title">Let's Connect</h2>
+    <section class="section contact-section" id="contact">
 
-        <p class="contact-text">
-            Interested in connecting or collaborating?
-            Feel free to reach out.
-        </p>
+        <div class="section-heading reveal">
 
-        <div class="contact-buttons">
+            <p class="section-label">GET IN TOUCH</p>
 
-            <a href="https://www.linkedin.com/in/naiha-p-s-941161337/"
-               target="_blank"
-               class="btn">
-                LinkedIn
-            </a>
+            <h2>Let's <span>Connect</span></h2>
 
-            <a href="https://github.com/naihaps"
-               target="_blank"
-               class="btn secondary-btn">
-                GitHub
-            </a>
+        </div>
+
+        <div class="contact-content reveal">
+
+            <h3>Have an opportunity or project in mind?</h3>
+
+            <p>
+                I am always interested in connecting with people,
+                learning new things and exploring opportunities
+                in technology.
+            </p>
+
+            <div class="contact-buttons">
+
+                <a href="https://github.com/Naihaps"
+                    target="_blank" rel="noopener noreferrer"
+                    class="btn primary-btn">
+                    GitHub ↗
+                </a>
+
+                <a href="https://www.linkedin.com/in/naiha-p-s-941161337/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="btn secondary-btn">
+                    LinkedIn ↗
+                </a>
+
+            </div>
 
         </div>
 
     </section>
 
 
-    <!-- Footer -->
-    <footer>
+    <!-- FOOTER -->
 
-        <p>
-            © 2026 Naiha PS. All Rights Reserved.
-        </p>
+    <footer class="footer">
+
+        <p>Designed & Built by <span>Naiha PS</span></p>
+
+        <p>© 2026 Naiha PS. All Rights Reserved.</p>
 
     </footer>
+
+
+    <!-- BACK TO TOP -->
+
+    <button id="back-to-top" class="back-to-top"
+        aria-label="Back to top">
+        ↑
+    </button>
 
 
     <script src="script.js"></script>
 
 </body>
+
 </html>
