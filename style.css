@@ -936,3 +936,19 @@ button {
     }
 
 }
+
+.contact-email {
+    margin-top: 22px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.contact-email a {
+    color: var(--secondary);
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.contact-email a:hover {
+    color: var(--primary);
+}
