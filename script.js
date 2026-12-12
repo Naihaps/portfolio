@@ -215,3 +215,27 @@ const yearElement = document.getElementById("current-year");
 if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
 }
+
+// COPY EMAIL FUNCTION
+
+async function copyEmail() {
+
+    const email = "naihaps@gmail.com";
+    const button = document.getElementById("copy-email-btn");
+    const status = document.getElementById("copy-status");
+
+    try {
+        await navigator.clipboard.writeText(email);
+
+        button.textContent = "Copied!";
+        status.textContent = "Email copied successfully!";
+
+    } catch (error) {
+        button.textContent = "Copy failed";
+        status.textContent = "Please copy the email manually.";
+    }
+
+    setTimeout(() => {
+        button.textContent = "Copy Email";
+    }, 2000);
+}
